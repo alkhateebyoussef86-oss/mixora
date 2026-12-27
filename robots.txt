@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /mixora/
+
+Sitemap: https://alkhateebyoussef86-oss.github.io/mixora/sitemap.xml
